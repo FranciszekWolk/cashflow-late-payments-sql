@@ -90,7 +90,7 @@ def export_results(conn: sqlite3.Connection, data_dir: Path, output: Path, as_of
                         for table in ('customers', 'invoices')},
         'included_invoices': results['portfolio_summary'][0]['invoice_count'],
     }
-    (output / 'run_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
+    (output / 'run_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8', newline='\n')
     write_findings(results, output, as_of)
     return results
 
@@ -150,7 +150,7 @@ receivables analysis, not a full cash flow statement: costs, tax, debt and cash 
 
 All figures come from the adjacent CSV exports. See `../docs/methodology.md` for definitions and limitations.
 '''
-    (output / 'findings.md').write_text(content, encoding='utf-8')
+    (output / 'findings.md').write_text(content, encoding='utf-8', newline='\n')
 
 
 def main() -> None:
