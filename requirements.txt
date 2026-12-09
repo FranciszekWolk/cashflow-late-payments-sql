@@ -1,0 +1,2 @@
+# Only needed to regenerate the PNG figures. Analysis and tests use the standard library.
+matplotlib>=3.8,<4
