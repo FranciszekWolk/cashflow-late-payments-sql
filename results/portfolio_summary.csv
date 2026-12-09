@@ -1,0 +1,2 @@
+as_of_date,invoice_count,active_customers,billed_amount_cents,received_amount_cents,open_amount_cents,overdue_amount_cents,paid_late_amount_cents,paid_late_count,paid_count,overdue_count,avg_days_late_paid,late_rate_paid_pct,overdue_share_open_pct,weighted_days_past_due
+2025-12-31,1800,60,2255148868,1779167444,475981424,292954331,646956677,512,1396,249,26.923828125,36.67621776504298,61.54742942237174,129.42589859509536

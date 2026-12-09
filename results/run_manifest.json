@@ -1,0 +1,23 @@
+{
+  "dataset_type": "entirely synthetic; not real company data",
+  "as_of_date": "2025-12-31",
+  "currency": "USD",
+  "money_storage": "integer cents",
+  "source_snapshot_end": "2025-12-31",
+  "files_sha256": {
+    "data/customers.csv": "4d94410320b8469d8344f7ec45bab35a45aebf0bf8ad0ca00a486bc74332819e",
+    "data/invoices.csv": "21f55684fed7215c946a27df5a55c13d816f0653c5e2f02fe31829b140235930",
+    "sql/00_schema.sql": "74f37641105f7d0bf6134c5b334a4f26af06b5b785e16c0a3001a279a75f92f4",
+    "sql/01_invoice_metrics.sql": "c75cfa98f13f77d9c044f2aa9cef447438bc38e1e921731c75118c6982e17049",
+    "sql/02_portfolio_summary.sql": "bb52d18aa8e9cd53816e1ad97dd67cd7f981823ca1c3e90e06319c89ea998361",
+    "sql/03_payment_status.sql": "d1280bd2c725670af3a1bb781f7d7deaece830c90e9256b4f3ce1d97c4b893f2",
+    "sql/04_receivables_aging.sql": "c4ad7c2334d3ea33623b3c308403f17fde8dc18f05ca90e5270246e66a10ceed",
+    "sql/05_customer_priority.sql": "34bc8aeadc75e2947f026f6b7e5e8c328408d85105090c5a4e96057f0678498d",
+    "sql/06_monthly_cashflow.sql": "1dc16c51ec6d89edb1cefdf6b7d22b9887a918071d7c64d71061b4701712b330"
+  },
+  "loaded_rows": {
+    "customers": 60,
+    "invoices": 1800
+  },
+  "included_invoices": 1800
+}
