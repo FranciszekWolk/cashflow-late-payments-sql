@@ -1,0 +1,21 @@
+name: Validate SQL analysis
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Verify business rules and checked-in results
+        run: python -m unittest discover -s tests -v
+      - name: Rebuild analysis
+        run: python scripts/run_analysis.py
+      - name: Verify no drift in reproducible exports
+        run: git diff --exit-code -- results
